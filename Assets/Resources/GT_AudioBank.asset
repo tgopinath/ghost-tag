@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6362193712649dc80edb127daebc2b, type: 3}
+  m_Name: GT_AudioBank
+  m_EditorClassIdentifier: GhostTag::GhostTag.Audio.AudioBank
+  Dash: {fileID: 8300000, guid: d0ee8363095fa42be8fbf60e57ade526, type: 3}
+  GhostDash: {fileID: 8300000, guid: 6653f52caaeef4890bc8feaa540d18af, type: 3}
+  Boo: {fileID: 8300000, guid: 146c739e319bb4f86b0f764f73c2aa2e, type: 3}
+  Capture: {fileID: 8300000, guid: d19fcf3f2fc8e4c6aa22a553c31c7cd7, type: 3}
+  Scream: {fileID: 8300000, guid: 1b9c1ba511746479098dfeb2995e1c87, type: 3}
+  LightOn: {fileID: 8300000, guid: 33b4f7fc2604541d2ac06f83a69e7c09, type: 3}
+  Stun: {fileID: 8300000, guid: 39b1e2c2e56494e4aa03ef8fd806d36d, type: 3}
+  Thunder: {fileID: 8300000, guid: 616021c0ab53d48f89d32029d66cbf35, type: 3}
+  Creak: {fileID: 8300000, guid: 1110dc51eec644b52a4b3b2e8983712a, type: 3}
+  Flicker: {fileID: 8300000, guid: 5d072645c4c0449cdb310ecc4b735a6a, type: 3}
+  Wind: {fileID: 8300000, guid: 3d1fac744154a4529868844e5862a0aa, type: 3}
+  Count: {fileID: 8300000, guid: 60ce9b6d32e354c12bf307d3881476bb, type: 3}
+  Go: {fileID: 8300000, guid: 403e198c891aa451aada02800297515c, type: 3}
+  Victory: {fileID: 8300000, guid: 214e0723a9ba24f46be74bb6de39cf9b, type: 3}
+  Defeat: {fileID: 8300000, guid: 19c73d84fc2224b43ae7ff2c1e05f29a, type: 3}
+  Click: {fileID: 8300000, guid: b017cbe1c50ba4771b00aee26e91bec5, type: 3}
+  MenuMusic: {fileID: 8300000, guid: 9260b679ae72b4d26acdd88a7396f5b2, type: 3}
+  BattleMusic: {fileID: 8300000, guid: dd17ca1afb7ec42e1b2b79472c7b2c1c, type: 3}
+  MusicVolume: 0.45

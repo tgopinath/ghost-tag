@@ -1,0 +1,50 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+
+# Secrets — never commit (Photon App ID, PlayFab secret, Firebase config, signing)
+Assets/Photon/Fusion/Resources/PhotonAppSettings.asset
+Assets/Photon/Fusion/Resources/PhotonAppSettings.asset.meta
+Assets/_Shift/Settings/Secrets/
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+.env*
+
+# Unity temp
+/.utmp/
+
+# Photon Fusion SDK: third-party, not redistributed. Import it from Photon.
+/Assets/Photon/
+/Assets/Photon.meta

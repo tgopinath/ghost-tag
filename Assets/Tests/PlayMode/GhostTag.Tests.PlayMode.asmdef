@@ -1,0 +1,28 @@
+{
+    "name": "GhostTag.Tests.PlayMode",
+    "rootNamespace": "GhostTag.Tests",
+    "references": [
+        "GhostTag",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Fusion.Unity",
+        "Photon.Realtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "Fusion.Runtime.dll",
+        "Fusion.Common.dll",
+        "Fusion.Realtime.dll",
+        "Fusion.Sockets.dll",
+        "Fusion.Log.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "noEngineReferences": false
+}
